@@ -5,7 +5,7 @@ It's recommended to setup a project folder outside of the your actual WoW instal
 git clone https://github.com/RealUI/RealUI.git
 ```
 
-Into this project folder, you will also want to clone the [RealUI branch of oUF](https://github.com/Gethe/oUF/tree/RealUI) and Aurora.
+Into this project folder, you will also want to clone the [RealUI branch of oUF](https://github.com/Gethe/oUF/tree/RealUI) and [Aurora ](https://github.com/Gethe/Aurora).
 
 ## Create Symlinks
 
