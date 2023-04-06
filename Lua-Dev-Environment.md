@@ -38,9 +38,10 @@ In order to load your working copy of RealUI in WoW, you will need to have the U
 
 For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/aa3325ed88b2a92d23ec276c7383e034) that can do this for you.
 
-## A proper Editor
+## Install Editor and Plugins
 
 There are of course several good editors out there, but for WoW addons [Visual Studio Code](http://code.visualstudio.com/) is most common for due to the tooling available specifically for WoW.
 
 ### Visual Studio Code
  - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) for syntax highlighting and linting
+ - [vscode-wow-api](https://github.com/Ketho/vscode-wow-api) for language server support and WoW API snippets and annotations 
