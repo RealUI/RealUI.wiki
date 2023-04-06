@@ -40,28 +40,7 @@ For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/
 
 ## A proper Editor
 
-There are of course several good editors out there for Lua development. [Atom](https://atom.io/) or [Visual Studio Code](http://code.visualstudio.com/) are popular options since they have tons of good plugins available for Lua/WoW dev.
-
-### Atom
- - [Language Lua WoW](https://atom.io/packages/language-lua-wow)
- - [Language ToC WoW](https://atom.io/packages/language-toc-wow)
+There are of course several good editors out there, but for WoW addons [Visual Studio Code](http://code.visualstudio.com/) is most common for due to the tooling available specifically for WoW.
 
 ### Visual Studio Code
- - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua)
-
-## Installing a Linter
-[Luacheck](https://github.com/luarocks/luacheck), which also serves as a static analyzer, is the Lua Linter to use and RealUI comes with a `.luacheckrc` config file that tells it what to look for and it will point out any mistakes you may make.
-
-You can download a statically linked binary with all deps included from [here](https://github.com/mpeterv/luacheck/releases/download/0.22.1/luacheck.exe) and put it somewhere on your `PATH`.
-
-### Getting a plugin for your editor
-
-#### Atom
- - [Base Linter](https://atom.io/packages/linter)
- - Plugins:   
- 	- [Linter Luacheck](https://atom.io/packages/linter-luacheck)
-
-#### Visual Studio Code
- - Base Linter: Not needed.
- - Plugins:
-	 - For Luacheck: Not needed, comes with vscode-lua.
+ - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) for syntax highlighting and linting
