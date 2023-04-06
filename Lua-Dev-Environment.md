@@ -43,5 +43,6 @@ For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/
 There are of course several good editors out there, but for WoW addons [Visual Studio Code](http://code.visualstudio.com/) is most common for due to the tooling available specifically for WoW.
 
 ### Visual Studio Code
- - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) for syntax highlighting and linting
- - [vscode-wow-api](https://github.com/Ketho/vscode-wow-api) for language server support and WoW API snippets and annotations 
+ - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) Lua syntax highlighting and linting
+ - [Lua Language server ](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) Lua IntelliSense, snippets, and annotations 
+ - [vscode-wow-api](https://github.com/Ketho/vscode-wow-api) language server plugin for WoW API
