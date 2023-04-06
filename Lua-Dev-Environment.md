@@ -1,5 +1,3 @@
-# Setting up the environment
-
 ## Clone the Repository
 
 It's recommended to setup a project folder outside of the your actual WoW installation. In this separate folder, clone the RealUI repository using your favorite Git client with the URL `https://github.com/RealUI/RealUI.git`, or use this command in your favorite CLI: 
@@ -7,16 +5,23 @@ It's recommended to setup a project folder outside of the your actual WoW instal
 git clone https://github.com/RealUI/RealUI.git
 ```
 
-*Note: cloning the repository anywhere in the World of Warcraft folder directly is not recommended. See [below](https://github.com/RealUI/RealUI/wiki/Lua-Dev-Environment#create-symlinks) for directions on how to load your dev environment in World of Warcraft.*
+Into this project folder, you will also want to clone the [RealUI branch of oUF](https://github.com/Gethe/oUF/tree/RealUI) and Aurora.
+
+## Create Symlinks
+
+In order to load your working copy of RealUI in WoW, you will need to have the UI "installed" just like if you install any addon in WoW. This can be accomplished by creating directory symbolic links from your project folder to the AddOns folder. 
+
+For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/aa3325ed88b2a92d23ec276c7383e034) that can do this for you.
+
 
 ## Download Libraries
 
 Most of the libraries RealUI uses are not included in the repo. Instead, they are downloaded as part of the packaging process to ensure that only the most recent versions are used. These libraries will need to be installed separately to ensure RealUI works properly.
 
-Most can be downloaded from Curse:
+They can be downloaded from Curse, and can be installed as you would any other addon rather than be placed in the project folder.
+
   * [Ace3](https://www.curseforge.com/wow/addons/ace3)
   * [AceGUI-3.0-SharedMediaWidets](https://www.curseforge.com/wow/addons/ace-gui-3-0-shared-media-widgets)
-  * [Aurora](https://www.curseforge.com/wow/addons/aurora) - Use the alpha version
   * [HereBeDragons](https://www.curseforge.com/wow/addons/herebedragons)
   * [LibChatAnims](https://www.curseforge.com/wow/addons/libchatanims)
   * [LibDualSpec-1.0](https://www.curseforge.com/wow/addons/libdualspec-1-0)
@@ -28,15 +33,6 @@ Most can be downloaded from Curse:
   * [LibSharedMedia-3.0](https://www.curseforge.com/wow/addons/libsharedmedia-3-0)
   * [LibTextDump-1.0](https://www.curseforge.com/wow/addons/libtextdump-1-0)
   * [LibWindow-1.1](https://www.curseforge.com/wow/addons/libwindow-1-1)
-
-
-In addition to those libraries, you will also need to clone or download the [RealUI branch of oUF](https://github.com/Gethe/oUF/tree/RealUI).
-
-## Create Symlinks
-
-In order to load your working copy of RealUI in WoW, you will need to have the UI "installed" just like if you install any addon in WoW. This can be accomplished by creating directory symbolic links from your project folder to the AddOns folder. 
-
-For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/aa3325ed88b2a92d23ec276c7383e034) that can do this for you.
 
 ## Install Editor and Plugins
 
