@@ -53,4 +53,3 @@ There are of course several good editors out there, but for WoW addons [Visual S
  - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) Lua syntax highlighting and linting
  - [lua-language-server](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) Lua IntelliSense, snippets, and annotations 
  - [vscode-wow-api](https://marketplace.visualstudio.com/items?itemName=ketho.wow-api) language server plugin for WoW API
-Install an [EditorConfig](https://editorconfig.org/) plugin for your text editor to automatically follow our indenting rules.
