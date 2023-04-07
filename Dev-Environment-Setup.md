@@ -1,16 +1,21 @@
-## Clone the Repository
-Be sure you have [git](https://git-scm.com/downloads) installed or a git gui client like [Fork](https://git-fork.com/)
+## Make a Fork
+Make sure you have a [GitHub account](https://github.com/signup/free), then [fork](https://github.com/RealUI/RealUI/fork) this repository. If you want to contribute to the skin that RealUI applies, you should also fork [Aurora](https://github.com/Gethe/Aurora/fork)
+
+
+## Clone to Your Computer
+Be sure you have [git](https://git-scm.com/downloads) installed or a git gui client like [Fork](https://git-fork.com/) and set up your [Git identity](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) so your commits are attributed to your name and email address properly.
 
 Once that's done, it's recommended to create a project folder outside of your actual WoW installation. In this separate folder, clone [RealUI](https://github.com/RealUI/RealUI) as well as [Aurora](https://github.com/Gethe/Aurora) and [oUF](https://github.com/Gethe/oUF). 
 
-```
+``` bash
 git clone https://github.com/RealUI/RealUI.git
 git clone https://github.com/Gethe/Aurora.git
 git clone https://github.com/Gethe/oUF.git
 ```
+**Note**: For RealUI and Aurora, you'll need to change these to match the url of your own fork if you made one.
 
-Once done you'll need to switch oUF's branch to RealUI:
-```
+Once done, you'll need to switch oUF's branch to RealUI:
+``` bash
 cd oUF
 git checkout RealUI
 ```
@@ -44,6 +49,8 @@ They can be downloaded from Curse, and can be installed as you would any other a
 ## Install Editor and Plugins
 There are of course several good editors out there, but for WoW addons [Visual Studio Code](http://code.visualstudio.com/) is most commonly used due to the tooling available for Lua as well as specifically for WoW.
 
+ - [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig) Enforce whitespace rules
  - [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) Lua syntax highlighting and linting
  - [lua-language-server](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) Lua IntelliSense, snippets, and annotations 
  - [vscode-wow-api](https://marketplace.visualstudio.com/items?itemName=ketho.wow-api) language server plugin for WoW API
+Install an [EditorConfig](https://editorconfig.org/) plugin for your text editor to automatically follow our indenting rules.
