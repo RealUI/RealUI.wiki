@@ -1,16 +1,24 @@
 ## Clone the Repository
-It's recommended to setup a project folder outside of the your actual WoW installation. In this separate folder, clone the RealUI repository using your favorite Git client with the URL `https://github.com/RealUI/RealUI.git`, or use this command in your favorite CLI: 
+Be sure you have [git](https://git-scm.com/downloads) installed or a git gui client like [Fork](https://git-fork.com/)
+
+Once that's done, it's recommended to create a project folder outside of your actual WoW installation. In this separate folder, clone [RealUI](https://github.com/RealUI/RealUI) as well as [Aurora](https://github.com/Gethe/Aurora) and [oUF](https://github.com/Gethe/oUF). 
+
 ```
 git clone https://github.com/RealUI/RealUI.git
+git clone https://github.com/Gethe/Aurora.git
+git clone https://github.com/Gethe/oUF.git
 ```
 
-Into this project folder, you will also want to clone the [RealUI branch of oUF](https://github.com/Gethe/oUF/tree/RealUI) and [Aurora](https://github.com/Gethe/Aurora).
-
+Once done you'll need to switch oUF's branch to RealUI:
+```
+cd oUF
+git checkout RealUI
+```
 
 ## Create Symlinks
 In order to load your working copy of RealUI in WoW, you will need to have the UI "installed" just like if you install any addon in WoW. This can be accomplished by creating directory symbolic links from your project folder to the AddOns folder. 
 
-For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/aa3325ed88b2a92d23ec276c7383e034) that can do this for you.
+For Windows users, there is a [Powershell script](https://gist.github.com/Gethe/aa3325ed88b2a92d23ec276c7383e034) that can do this for you. This script assumes you have all three linked repos cloned in the same folder.
 
 
 ## Download Libraries
